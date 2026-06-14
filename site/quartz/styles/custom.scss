@@ -1,0 +1,52 @@
+@use "./base.scss";
+
+// put your custom CSS here!
+
+.page:has(article.awm-matrix-page) {
+  max-width: min(96vw, 2200px);
+}
+
+.page:has(article.awm-matrix-page) > #quartz-body {
+  grid-template-columns: minmax(220px, 280px) minmax(0, 1fr) minmax(220px, 280px);
+}
+
+article.awm-matrix-page {
+  font-size: 0.94rem;
+}
+
+article.awm-matrix-page table {
+  table-layout: auto;
+  width: max-content;
+  min-width: 100%;
+  line-height: 1.35;
+}
+
+article.awm-matrix-page th,
+article.awm-matrix-page td {
+  white-space: normal;
+  overflow-wrap: normal;
+  word-break: normal;
+  vertical-align: top;
+}
+
+article.awm-matrix-page .table-container,
+article.awm-matrix-page .table-wrapper {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+article.awm-matrix-page h4 {
+  margin-top: 1.4rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--lightgray);
+}
+
+article.awm-matrix-page h4 + ul {
+  margin-top: 0.35rem;
+}
+
+@media (max-width: 1200px) {
+  .page:has(article.awm-matrix-page) > #quartz-body {
+    grid-template-columns: minmax(220px, 280px) minmax(0, 1fr);
+  }
+}

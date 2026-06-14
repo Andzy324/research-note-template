@@ -1,0 +1,47 @@
+/* Give the Articulated_WM matrix page a wide reading canvas. */
+.markdown-preview-view.awm-matrix-page,
+.markdown-rendered.awm-matrix-page {
+  --file-line-width: min(1900px, calc(100vw - 4rem));
+}
+
+.markdown-preview-view.awm-matrix-page .markdown-preview-sizer,
+.markdown-rendered.awm-matrix-page .markdown-preview-sizer {
+  max-width: min(1900px, calc(100vw - 4rem));
+}
+
+.markdown-preview-view.awm-matrix-page table,
+.markdown-rendered.awm-matrix-page table {
+  table-layout: auto;
+  width: max-content;
+  min-width: 100%;
+  font-size: 0.9em;
+  line-height: 1.35;
+}
+
+.markdown-preview-view.awm-matrix-page th,
+.markdown-preview-view.awm-matrix-page td,
+.markdown-rendered.awm-matrix-page th,
+.markdown-rendered.awm-matrix-page td {
+  white-space: normal;
+  overflow-wrap: normal;
+  word-break: normal;
+  vertical-align: top;
+}
+
+.markdown-preview-view.awm-matrix-page .table-wrapper,
+.markdown-rendered.awm-matrix-page .table-wrapper {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.markdown-preview-view.awm-matrix-page h4,
+.markdown-rendered.awm-matrix-page h4 {
+  margin-top: 1.4rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+.markdown-preview-view.awm-matrix-page h4 + ul,
+.markdown-rendered.awm-matrix-page h4 + ul {
+  margin-top: 0.35rem;
+}

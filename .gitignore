@@ -1,0 +1,26 @@
+# Local editor/workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.vscode/
+.claudian/sessions/
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Node/Quartz
+site/node_modules/
+site/public/
+site/.quartz-cache/
+site/tsconfig.tsbuildinfo
+
+# Temporary extraction/build workspaces
+tmp/
+tmp/DeepPaperNote/
+
+# Secrets
+.env
+.env.*
+!.env.example

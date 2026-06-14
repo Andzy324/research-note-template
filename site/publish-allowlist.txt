@@ -1,0 +1,4 @@
+# Add vault-relative paths to publish into Quartz, one per line.
+# Example:
+# Papers
+# Surveys
